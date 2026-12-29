@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#101820" />
+  <title>Road Racer — Stage 1</title>
+</head>
+<body>
+  <div id="app">
+    <div id="hud">
+      <div class="brand">ROAD RACER <small>STAGE 01 · TEST TRACK</small></div>
+      <div class="speed"><strong id="speed">000</strong><span>KM/H</span></div>
+      <div class="help" id="help">W / ↑ تسارع · S / ↓ فرامل · A D / ← → توجيه · C تغيير الكاميرا</div>
+      <button id="camera">الكاميرا: خلفية</button>
+    </div>
+    <div id="mobile-controls">
+      <div class="steer">
+        <button data-key="left">◀</button>
+        <button data-key="right">▶</button>
+      </div>
+      <div class="pedals">
+        <button data-key="brake">فرامل</button>
+        <button data-key="gas" class="gas">تسارع</button>
+      </div>
+    </div>
+    <div id="loading">جاري تجهيز الحلبة...</div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
